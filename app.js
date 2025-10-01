@@ -84,7 +84,7 @@ io.on("connection",function(uniquesocket){  //whenever someone comes on our web 
         }
     })
 })   
-server.listen(3001, function(){
+server.listen(3000, function(){
     console.log("listening on port 3000");
     
 })

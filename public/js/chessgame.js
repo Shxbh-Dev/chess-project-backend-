@@ -81,7 +81,7 @@ const renderBoard = function(){
       userElement.textContent = "You`re Player 2 (Black)";
       userElement.classList.remove("bg-white");
       userElement.classList.add("bg-gray-200", "text-black"); // light background for black
-}   else {
+}   else if (!playerRole) {
       userElement.textContent = "You`re Spectator";
       userElement.classList.remove("bg-black", "bg-gray-200");
       userElement.classList.add("bg-white", "text-black");
